@@ -1,4 +1,4 @@
-# Inmunology analysis
+# Code files accompanying the paper "Response metrics of T-cell activation models"
 
 Files for:
 
